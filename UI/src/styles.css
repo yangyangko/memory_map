@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; font-family: system-ui, Arial, sans-serif; }
+
+/* Make the app and map take the full viewport */
+.app { height: 100vh; margin: 0; }
+
+/* Remove previous page-style paddings so the map uses full space */
+header, main, footer { display: none; }
+
+/* Keep a short helper style if needed elsewhere */
+.fullscreen-note { position: absolute; top: 8px; left: 8px; z-index: 5; background: rgba(255,255,255,0.9); padding: 6px 8px; border-radius: 4px; font-size: 13px; }
